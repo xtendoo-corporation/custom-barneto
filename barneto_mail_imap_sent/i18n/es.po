@@ -1,0 +1,351 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* barneto_mail_imap_sent
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 19:29+0000\n"
+"PO-Revision-Date: 2026-12-20 19:29+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/mail_imap_sent_queue.py:0
+msgid "APPEND refused: %(error)s"
+msgstr "APPEND rechazado: %(error)s"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,help:barneto_mail_imap_sent.field_ir_mail_server__imap_copy_notifications
+msgid ""
+"Also copy the internal and automatic notifications of Odoo (activities, "
+"notifications to internal followers, invitations, password reset...). By "
+"default only the emails sent to customers and vendors from documents are "
+"copied."
+msgstr ""
+"Copia también las notificaciones internas y automáticas de Odoo "
+"(actividades, avisos a seguidores internos, invitaciones, restablecimiento "
+"de contraseña...). Por defecto solo se copian los correos enviados a "
+"clientes y proveedores desde documentos."
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__attempts
+msgid "Attempts"
+msgstr "Intentos"
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/mail_imap_sent_queue.py:0
+msgid "Cannot open the folder %(folder)s: %(error)s"
+msgstr "No se puede abrir la carpeta %(folder)s: %(error)s"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_ir_mail_server__imap_copy_notifications
+msgid "Copy Notifications"
+msgstr "Copiar notificaciones"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_ir_mail_server__imap_copy_from_filter
+msgid "Copy Only From"
+msgstr "Copiar solo desde"
+
+#. module: barneto_mail_imap_sent
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.ir_mail_server_form
+msgid "Copy to Sent (IMAP)"
+msgstr "Copia en Enviados (IMAP)"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_ir_mail_server__imap_sent_enabled
+msgid "Copy to Sent folder (IMAP)"
+msgstr "Copiar en Enviados (IMAP)"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields.selection,name:barneto_mail_imap_sent.selection__mail_imap_sent_queue__state__done
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.mail_imap_sent_queue_view_search
+msgid "Done"
+msgstr "Hecho"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields.selection,name:barneto_mail_imap_sent.selection__mail_imap_sent_queue__state__error
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.mail_imap_sent_queue_view_search
+msgid "Error"
+msgstr ""
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/ir_mail_server.py:0
+msgid "Folders: %(folders)s"
+msgstr "Carpetas: %(folders)s"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__id
+msgid "ID"
+msgstr ""
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_ir_mail_server__imap_encryption
+msgid "IMAP Encryption"
+msgstr "Cifrado IMAP"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_ir_mail_server__imap_password
+msgid "IMAP Password"
+msgstr "Contraseña IMAP"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_ir_mail_server__imap_port
+msgid "IMAP Port"
+msgstr "Puerto IMAP"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.actions.act_window,name:barneto_mail_imap_sent.action_mail_imap_sent_queue
+#: model:ir.model,name:barneto_mail_imap_sent.model_mail_imap_sent_queue
+#: model:ir.ui.menu,name:barneto_mail_imap_sent.menu_mail_imap_sent_queue
+msgid "IMAP Sent Copy Queue"
+msgstr "Cola de copias en Enviados (IMAP)"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_ir_mail_server__imap_host
+msgid "IMAP Server"
+msgstr "Servidor IMAP"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_ir_mail_server__imap_user
+msgid "IMAP Username"
+msgstr "Usuario IMAP"
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/ir_mail_server.py:0
+msgid "IMAP connection failed: %(error)s"
+msgstr "Ha fallado la conexión IMAP: %(error)s"
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/ir_mail_server.py:0
+msgid "IMAP connection successful"
+msgstr "Conexión IMAP correcta"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__last_error
+msgid "Last Error"
+msgstr "Último error"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model,name:barneto_mail_imap_sent.model_ir_mail_server
+msgid "Mail Server"
+msgstr "Servidor de correo"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.actions.server,name:barneto_mail_imap_sent.ir_cron_imap_sent_queue_ir_actions_server
+msgid "Mail: IMAP Sent Copy Queue"
+msgstr "Correo: cola de copias en Enviados (IMAP)"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.actions.server,name:barneto_mail_imap_sent.ir_cron_imap_sent_queue_cleanup_ir_actions_server
+msgid "Mail: IMAP Sent Copy Queue Cleanup"
+msgstr "Correo: limpieza de la cola de copias en Enviados (IMAP)"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__message_id
+msgid "Message-ID"
+msgstr ""
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,help:barneto_mail_imap_sent.field_ir_mail_server__imap_sent_folder
+msgid ""
+"Name of the Sent folder, e.g. \"Enviados\", \"Sent\" or \"INBOX.Sent\". Use "
+"the Test IMAP Connection button to list the folders of the mailbox."
+msgstr ""
+"Nombre de la carpeta de enviados, p. ej. \"Enviados\", \"Sent\" o "
+"\"INBOX.Sent\". Use el botón Probar conexión IMAP para ver las carpetas del "
+"buzón."
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields.selection,name:barneto_mail_imap_sent.selection__ir_mail_server__imap_encryption__none
+msgid "None"
+msgstr "Ninguno"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,help:barneto_mail_imap_sent.field_ir_mail_server__imap_copy_from_filter
+msgid ""
+"Only copy the emails whose From contains this address. When empty, the IMAP "
+"username is used."
+msgstr ""
+"Solo copia los correos cuyo remitente (From) contenga esta dirección. Si se "
+"deja vacío, se usa el usuario IMAP."
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__mail_server_id
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.mail_imap_sent_queue_view_search
+msgid "Outgoing Mail Server"
+msgstr "Servidor de correo saliente"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model,name:barneto_mail_imap_sent.model_mail_mail
+msgid "Outgoing Mails"
+msgstr "Correos salientes"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields.selection,name:barneto_mail_imap_sent.selection__mail_imap_sent_queue__state__pending
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.mail_imap_sent_queue_view_search
+msgid "Pending"
+msgstr "Pendiente"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__raw_message
+msgid "Raw Message"
+msgstr "Mensaje en bruto"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.actions.server,name:barneto_mail_imap_sent.action_mail_imap_sent_queue_retry
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.mail_imap_sent_queue_view_form
+msgid "Retry"
+msgstr "Reintentar"
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/mail_imap_sent_queue.py:0
+msgid "SEARCH refused: %(error)s"
+msgstr "SEARCH rechazado: %(error)s"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields.selection,name:barneto_mail_imap_sent.selection__ir_mail_server__imap_encryption__ssl
+msgid "SSL/TLS"
+msgstr ""
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields.selection,name:barneto_mail_imap_sent.selection__ir_mail_server__imap_encryption__starttls
+msgid "STARTTLS"
+msgstr ""
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_ir_mail_server__imap_sent_folder
+msgid "Sent Folder"
+msgstr "Carpeta de enviados"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__date
+msgid "Sent On"
+msgstr "Enviado el"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__state
+msgid "State"
+msgstr "Estado"
+
+#. module: barneto_mail_imap_sent
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.mail_imap_sent_queue_view_search
+msgid "Status"
+msgstr "Estado"
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,help:barneto_mail_imap_sent.field_ir_mail_server__imap_sent_enabled
+msgid ""
+"Store a copy of the emails sent through this server in the Sent folder of "
+"the mailbox, using IMAP APPEND."
+msgstr ""
+"Guarda una copia de los correos enviados por este servidor en la carpeta de "
+"enviados del buzón, mediante IMAP APPEND."
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__subject
+msgid "Subject"
+msgstr "Asunto"
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/ir_mail_server.py:0
+msgid "Suggested Sent folder: %(folder)s"
+msgstr "Carpeta de enviados sugerida: %(folder)s"
+
+#. module: barneto_mail_imap_sent
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.ir_mail_server_form
+msgid "Test IMAP Connection"
+msgstr "Probar conexión IMAP"
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/ir_mail_server.py:0
+msgid "The IMAP port is not valid."
+msgstr "El puerto IMAP no es válido."
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/ir_mail_server.py:0
+msgid "The IMAP server and username are required."
+msgstr "El servidor y el usuario IMAP son obligatorios."
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/ir_mail_server.py:0
+msgid "The IMAP server did not list the folders."
+msgstr "El servidor IMAP no ha devuelto la lista de carpetas."
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/ir_mail_server.py:0
+msgid ""
+"The IMAP server, username and Sent folder are required to copy the emails of"
+" %(server)s to the Sent folder."
+msgstr ""
+"El servidor IMAP, el usuario y la carpeta de enviados son obligatorios para "
+"copiar los correos de %(server)s en la carpeta de enviados."
+
+#. module: barneto_mail_imap_sent
+#. odoo-python
+#: code:addons/barneto_mail_imap_sent/models/ir_mail_server.py:0
+msgid "The configured folder \"%(folder)s\" does not exist."
+msgstr "La carpeta configurada \"%(folder)s\" no existe."
+
+#. module: barneto_mail_imap_sent
+#: model:ir.model.fields,field_description:barneto_mail_imap_sent.field_mail_imap_sent_queue__email_to
+msgid "To"
+msgstr "Para"
+
+#. module: barneto_mail_imap_sent
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.ir_mail_server_form
+msgid "e.g. Enviados, Sent, INBOX.Sent"
+msgstr "p. ej. Enviados, Sent, INBOX.Sent"
+
+#. module: barneto_mail_imap_sent
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.ir_mail_server_form
+msgid "e.g. info@example.com"
+msgstr "p. ej. info@ejemplo.com"
+
+#. module: barneto_mail_imap_sent
+#: model_terms:ir.ui.view,arch_db:barneto_mail_imap_sent.ir_mail_server_form
+msgid "e.g. mail.example.com"
+msgstr "p. ej. mail.ejemplo.com"
