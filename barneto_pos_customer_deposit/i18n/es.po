@@ -1,0 +1,244 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* barneto_pos_customer_deposit
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 13:41+0000\n"
+"PO-Revision-Date: 2026-12-21 13:41+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid "%s has no balance in favour."
+msgstr "%s no tiene saldo a favor."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid ""
+"%s only has %s in favour. Reduce the amount paid with the balance in favour."
+msgstr ""
+"%s solo tiene %s a favor. Reduce el importe pagado con el saldo a favor."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-python
+#: code:addons/barneto_pos_customer_deposit/models/pos_payment_method.py:0
+msgid ""
+"A payment method that uses customer deposits must be a customer account "
+"method that identifies the customer."
+msgstr ""
+"Una forma de pago que usa las entregas a cuenta debe ser de tipo cuenta de "
+"cliente e identificar al cliente."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid "Balance in favour"
+msgstr "Saldo a favor"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid "Balance in favour of %s: %s"
+msgstr "Saldo a favor de %s: %s"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.js:0
+msgid "Current balance in favour: %s"
+msgstr "Saldo a favor actual: %s"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-python
+#: code:addons/barneto_pos_customer_deposit/models/pos_order.py:0
+#: model:ir.model.fields,field_description:barneto_pos_customer_deposit.field_pos_order__barneto_is_customer_deposit
+msgid "Customer deposit"
+msgstr "Entrega a cuenta"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-python
+#: code:addons/barneto_pos_customer_deposit/models/pos_order.py:0
+msgid "Customer deposit - %s"
+msgstr "Entrega a cuenta - %s"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-python
+#: code:addons/barneto_pos_customer_deposit/models/pos_order.py:0
+msgid "Customer deposit of %(partner)s using %(method)s (%(session)s)"
+msgstr "Entrega a cuenta de %(partner)s con %(method)s (%(session)s)"
+
+#. module: barneto_pos_customer_deposit
+#: model_terms:ir.ui.view,arch_db:barneto_pos_customer_deposit.view_pos_order_filter_barneto_deposit
+msgid "Customer deposits"
+msgstr "Entregas a cuenta"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid "Customer required"
+msgstr "Cliente obligatorio"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.xml:0
+msgid "Deposit"
+msgstr "Entrega a cuenta"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.js:0
+msgid "Deposit of %s (%s)"
+msgstr "Entrega a cuenta de %s (%s)"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.js:0
+msgid "Deposit of %s registered for %s. Balance in favour: %s"
+msgstr "Entrega a cuenta de %s registrada para %s. Saldo a favor: %s"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.js:0
+msgid "Deposit of %s: payment method"
+msgstr "Entrega a cuenta de %s: forma de pago"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid ""
+"Do not combine the balance in favour with another customer account method."
+msgstr ""
+"No combines el saldo a favor con otra forma de pago de cuenta de cliente."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.xml:0
+msgid "Entrega a cuenta"
+msgstr "Entrega a cuenta"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/closing_popup.xml:0
+msgid "Entregas a cuenta"
+msgstr "Entregas a cuenta"
+
+#. module: barneto_pos_customer_deposit
+#: model:ir.model.fields,help:barneto_pos_customer_deposit.field_pos_order__barneto_is_customer_deposit
+msgid ""
+"Money collected from the customer in the POS without a sale (Entrega a "
+"cuenta). It is kept as a credit in the customer account."
+msgstr ""
+"Dinero cobrado al cliente en el TPV sin venta (entrega a cuenta). Queda como"
+" saldo a favor en la cuenta del cliente."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-python
+#: code:addons/barneto_pos_customer_deposit/models/pos_order.py:0
+msgid "Open a POS session before registering a deposit."
+msgstr "Abre una sesión del TPV antes de registrar una entrega a cuenta."
+
+#. module: barneto_pos_customer_deposit
+#: model:ir.model.fields,help:barneto_pos_customer_deposit.field_pos_payment_method__barneto_use_customer_deposit
+msgid ""
+"Payments with this method are covered by the customer's deposits registered "
+"from the POS (Entrega a cuenta)."
+msgstr ""
+"Los pagos con esta forma de pago se cubren con las entregas a cuenta del "
+"cliente registradas en el TPV."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.js:0
+msgid "Register deposit"
+msgstr "Registrar entrega"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid ""
+"Remove the other customer account payment before using the balance in "
+"favour."
+msgstr ""
+"Quita el otro pago de cuenta de cliente antes de usar el saldo a favor."
+
+#. module: barneto_pos_customer_deposit
+#: model:pos.payment.method,name:barneto_pos_customer_deposit.pos_payment_method_customer_deposit
+msgid "Saldo a favor"
+msgstr "Saldo a favor"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#. odoo-python
+#: code:addons/barneto_pos_customer_deposit/models/pos_order.py:0
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.js:0
+msgid "Select a cash or bank payment method."
+msgstr "Selecciona una forma de pago de efectivo o banco."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid "Select the customer to use the balance in favour."
+msgstr "Selecciona el cliente para usar su saldo a favor."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#. odoo-python
+#: code:addons/barneto_pos_customer_deposit/models/pos_order.py:0
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.js:0
+msgid "Select the customer who makes the deposit."
+msgstr "Selecciona el cliente que hace la entrega a cuenta."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid "The balance in favour cannot be checked without connection."
+msgstr "No se puede comprobar el saldo a favor sin conexión."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid "The balance in favour is already applied."
+msgstr "El saldo a favor ya está aplicado."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-python
+#: code:addons/barneto_pos_customer_deposit/models/pos_order.py:0
+msgid "The deposit amount must be greater than zero."
+msgstr "El importe de la entrega debe ser mayor que cero."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/payment_screen.js:0
+msgid ""
+"This ticket already uses the balance in favour. Do not combine it with "
+"another customer account method."
+msgstr ""
+"Este ticket ya usa el saldo a favor. No lo combines con otra forma de pago "
+"de cuenta de cliente."
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/control_buttons.js:0
+msgid "Unable to register the customer deposit."
+msgstr "No se ha podido registrar la entrega a cuenta."
+
+#. module: barneto_pos_customer_deposit
+#: model:ir.model.fields,field_description:barneto_pos_customer_deposit.field_pos_payment_method__barneto_use_customer_deposit
+msgid "Use customer deposits"
+msgstr "Usar entregas a cuenta"
+
+#. module: barneto_pos_customer_deposit
+#. odoo-javascript
+#: code:addons/barneto_pos_customer_deposit/static/src/app/closing_popup.xml:0
+msgid "Ya incluidas en los importes de cada forma de pago."
+msgstr "Ya incluidas en los importes de cada forma de pago."

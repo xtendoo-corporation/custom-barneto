@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="pos_payment_method_view_form_barneto_deposit" model="ir.ui.view">
+        <field name="name">pos.payment.method.form.barneto.deposit</field>
+        <field name="model">pos.payment.method</field>
+        <field name="inherit_id" ref="point_of_sale.pos_payment_method_view_form"/>
+        <field name="arch" type="xml">
+            <field name="split_transactions" position="after">
+                <field
+                    name="barneto_use_customer_deposit"
+                    invisible="type != 'pay_later'"
+                />
+            </field>
+        </field>
+    </record>
+</odoo>

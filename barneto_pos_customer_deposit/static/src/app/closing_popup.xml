@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-inherit="point_of_sale.ClosePosPopup" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('payment-methods-overview')]" position="inside">
+            <div
+                t-if="props.barneto_deposits and props.barneto_deposits.transactions.length"
+                class="o_barneto_closing_deposits w-100 mb-3"
+            >
+                <div class="text-muted small mb-1">
+                    Ya incluidas en los importes de cada forma de pago.
+                </div>
+                <PaymentMethodBreakdown
+                    title.translate="Entregas a cuenta"
+                    total_amount="props.barneto_deposits.total_amount"
+                    transactions="props.barneto_deposits.transactions"
+                />
+            </div>
+        </xpath>
+    </t>
+</templates>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Customer account method used to spend customer deposits.
+         It must be added to the point of sale configuration. -->
+    <record id="pos_payment_method_customer_deposit" model="pos.payment.method">
+        <field name="name">Saldo a favor</field>
+        <field name="split_transactions" eval="True"/>
+        <field name="barneto_use_customer_deposit" eval="True"/>
+    </record>
+</odoo>
